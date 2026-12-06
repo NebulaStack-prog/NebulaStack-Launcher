@@ -225,5 +225,33 @@
       "digest": "sha256:45413988208cec02c27daeb44f02c8a1f7a9a9dd1817929567979abe31443473",
       "url": "https://github.com/NebulaStack-prog/Droso-Path/releases/download/v0.1.0/DrosoPath.exe"
     }
+  },
+  {
+    "id": "NS-025",
+    "name": "Symforge",
+    "repo": "Symforge",
+    "category": "Infotech",
+    "description": "Desktop studio for creating, editing and animating ASCII art, with image and video conversion and multiple export formats.",
+    "release": {
+      "version": "v0.2.1",
+      "name": "Symforge.exe",
+      "size": 144677554,
+      "digest": "sha256:7c24bd324e3a72bb7839133a4e09282a26c504d0ed19a2bd25e9e0806504f8e9",
+      "url": "https://github.com/NebulaStack-prog/Symforge/releases/download/v0.2.1/Symforge.exe"
+    }
+  },
+  {
+    "id": "NS-026",
+    "name": "Racing Line",
+    "repo": "Racing-Line",
+    "category": "Games",
+    "description": "Pseudo-3D arcade racing game with night circuits, rain, AI opponents and lap timing.",
+    "release": {
+      "version": "v0.1.3",
+      "name": "RacingLine.exe",
+      "size": 31560905,
+      "digest": "sha256:394c0cbbd918aa5de464bb7f8b8b6e3bb169fe206cc900503b7795108d5f107a",
+      "url": "https://github.com/NebulaStack-prog/Racing-Line/releases/download/v0.1.3/RacingLine.exe"
+    }
   }
 ]
