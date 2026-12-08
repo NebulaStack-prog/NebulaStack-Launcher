@@ -233,11 +233,11 @@
     "category": "Infotech",
     "description": "Desktop studio for creating, editing and animating ASCII art, with image and video conversion and multiple export formats.",
     "release": {
-      "version": "v0.2.1",
+      "version": "v0.2.2",
       "name": "Symforge.exe",
-      "size": 144677554,
-      "digest": "sha256:7c24bd324e3a72bb7839133a4e09282a26c504d0ed19a2bd25e9e0806504f8e9",
-      "url": "https://github.com/NebulaStack-prog/Symforge/releases/download/v0.2.1/Symforge.exe"
+      "size": 144684394,
+      "digest": "sha256:12a775d6b0d1abd82cb66a84b06557cd28e47d838554db3e2451284e3e8dc912",
+      "url": "https://github.com/NebulaStack-prog/Symforge/releases/download/v0.2.2/Symforge.exe"
     }
   },
   {
